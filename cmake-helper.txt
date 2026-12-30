@@ -1,0 +1,5 @@
+Command	What it does
+cmake -S . -B build	//Configure: source is here, output goes in build/
+cmake --build build	//Compile and link
+cmake --build build --clean-first	//Rebuild from scratch
+cmake --help	//List the options

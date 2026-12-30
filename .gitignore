@@ -1,0 +1,10 @@
+# Build output
+build/
+
+# clangd index and compile database
+.cache/
+compile_commands.json
+
+# macOS (._* files appear on external drives)
+.DS_Store
+._*
